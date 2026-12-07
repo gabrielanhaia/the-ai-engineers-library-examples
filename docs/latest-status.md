@@ -3,19 +3,19 @@
 Written by the weekly CI job. Not a pin: the pins
 are in [versions.md](versions.md).
 
-Run: 2026-11-30T18:43Z, [log](https://github.com/gabrielanhaia/the-ai-engineers-library-examples/actions/runs/46459725798)
+Run: 2026-12-07T18:50Z, [log](https://github.com/gabrielanhaia/the-ai-engineers-library-examples/actions/runs/47866105226)
 
 ## Versions
 
 | Image | Pinned | Latest | Moved |
 |---|---|---|---|
-| `ghcr.io/ggml-org/llama.cpp` | `server-v0.4.1` | `server-v1.1.0` | yes |
+| `ghcr.io/ggml-org/llama.cpp` | `server-v0.4.1` | `server-v1.1.1` | yes |
 | `vllm/vllm-openai-cpu` | `v0.29.0` | `v0.34.0` | yes |
 | `ghcr.io/vllm-project/guidellm` | `v0.7.4` | `v0.8.1` | yes |
 | `prom/prometheus` | `v3.14.0` | `v3.16.0` | yes |
 | `grafana/grafana` | `13.2.2` | `13.3.2` | yes |
-| `ghcr.io/llm-d/llm-d-inference-sim` | `v0.11.2` | `v1.2.0` | yes |
-| `ghcr.io/llm-d/llm-d-router-endpoint-picker` | `v0.10.0` | `v1.0.0` | yes |
+| `ghcr.io/llm-d/llm-d-inference-sim` | `v0.11.2` | `v1.1.0` | yes |
+| `ghcr.io/llm-d/llm-d-router-endpoint-picker` | `v0.10.0` | `v1.1.0` | yes |
 | `kindest/node` | pinned | not tracked | no |
 | `docker.io/istio/pilot` | pinned | not tracked | no |
 | `docker.io/istio/proxyv2` | pinned | not tracked | no |
